@@ -5,3 +5,15 @@ db.json
 node_modules/
 public/
 .deploy*/
+node_modules_windows_backup/
+package-lock.old.json
+package-lock.windows.json
+
+# Old theme backup
+/themes/butterfly_old/
+/themes/butterfly202603191635.zip
+
+# Migration backups
+/package-lock.old.json
+/package-lock.windows.json
+/node_modules_windows_backup/

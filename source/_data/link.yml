@@ -1,0 +1,9 @@
+- class_name: 友情链接
+  class_desc: 那些人，那些事
+  link_list:
+    - name: 404nobugs
+      link: 
+      avatar: https://cdn.jsdelivr.net/gh/S1gma0/image/202312081548520.png
+    - name: nosecurity
+      link: 
+      avatar: https://cdn.jsdelivr.net/gh/S1gma0/image/202312081542548.png
